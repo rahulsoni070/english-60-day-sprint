@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>60-Day Corporate English Sprint</title>
+<meta name="claude:search" content="A 60-day plan to improve spoken and written English for office work and job interviews, at 30 to 40 minutes a day. Each day has a short YouTube lesson and speaking or writing practice, with tick boxes and a progress bar saved in the browser. Similar to a study tracker or habit checklist.">
+<meta name="description" content="60 days, 30-40 minutes a day: short video lessons plus speaking and writing practice for office English and interviews. Tick and track progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#e9f5ef);--mut:light-dark(#5b615e,#93a89d);--card:light-dark(#fff,#0a2118);--soft:light-dark(#f3f6f4,#0f2a1f);--line:light-dark(#e2e7e4,#1c3a2d);--line2:light-dark(#c9d2cd,#2c5241);--acc:light-dark(#00a86b,#2fd393);--acc-ink:light-dark(#fff,#04140d);--pink:light-dark(#ffd6e0,#3a1c26);--pink-ink:light-dark(#4a1222,#ffd6e0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.in{max-width:900px;margin:0 auto;padding:14px 16px 12px}
+.row{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+h1{font-weight:800;font-size:clamp(24px,4.6vw,36px);line-height:1.05;margin:0;letter-spacing:-.02em}
+.sub{color:var(--mut);font-size:14px;margin:6px 0 0}
+.meter{display:flex;align-items:center;gap:12px;margin-top:12px}
+.bar{flex:1;height:10px;border-radius:99px;background:var(--soft);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .35s}
+.pct{font-weight:700;font-size:14px;min-width:4ch;text-align:right;font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile:first-child{background:var(--pink);border-color:var(--pink);color:var(--pink-ink)}
+.tile b{display:block;font-size:19px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.tile b small{font-size:13px;font-weight:500;opacity:.7}
+.tile span{font-size:13px;opacity:.8}
+.ctl{display:flex;gap:6px;margin-top:12px;overflow-x:auto;padding-bottom:2px}
+.chip,.btn{font:inherit;font-size:13.5px;padding:8px 13px;min-height:40px;border-radius:99px;cursor:pointer;background:var(--card);border:1px solid var(--line);color:var(--ink);white-space:nowrap;flex:none}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:500}
+.btn{border-radius:8px;font-weight:500}
+.btn:hover,.chip:hover{border-color:var(--line2)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{max-width:900px;margin:0 auto;padding:0 16px 64px}
+.how{margin:18px 0 0;background:var(--soft);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.how b{font-weight:700}
+.ph{display:flex;align-items:center;gap:10px;margin:30px 0 10px}
+.ph h2{font-size:17px;font-weight:700;margin:0;white-space:nowrap}
+.ph .r{flex:1;height:1px;background:var(--line)}
+.ph .c{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:7px;overflow:hidden}
+details[open]{border-color:var(--line2);box-shadow:0 8px 24px -14px rgba(0,0,0,.25)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:11px;padding:11px 13px}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:var(--soft)}
+.n{flex:none;width:40px;height:36px;border-radius:7px;display:grid;place-items:center;font-weight:700;font-size:14px;background:var(--soft);border:1px solid var(--line);color:var(--mut);font-variant-numeric:tabular-nums}
+details[data-done="1"] .n{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+details[data-done="1"] .t{color:var(--mut);text-decoration:line-through}
+.top{flex:1}
+.t{display:block;font-weight:500;font-size:15.5px}
+.m{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mini{flex:none;width:46px;height:6px;border-radius:99px;background:var(--soft);overflow:hidden}
+.mini i{display:block;height:100%;background:var(--acc);width:0}
+.car{flex:none;color:var(--mut);font-size:12px;transition:transform .2s}
+details[open] .car{transform:rotate(90deg)}
+.body{padding:2px 14px 14px 64px}
+.st{font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 4px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+li:last-child{border-bottom:0}
+li input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc);cursor:pointer}
+li.d>span,li.d>a{color:var(--mut);text-decoration:line-through}
+li a{text-decoration-color:var(--line2);text-underline-offset:3px}
+li a:hover{color:var(--acc)}
+.yt{flex:none;font-size:11px;font-weight:700;background:var(--pink);color:var(--pink-ink);border-radius:4px;padding:1px 5px;margin-top:3px}
+.nv{font-size:14px;color:var(--mut);margin:4px 0 0}
+.foc{margin:12px 0 0;background:var(--soft);border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:9px 12px;font-size:14.5px}
+.foc b{font-weight:700}
+.hid{display:none}
+footer{max-width:900px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:13px}
+@media(max-width:600px){header{position:static}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.body{padding-left:14px}.mini{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="row"><h1>60-Day Corporate English Sprint</h1><button class="btn" id="go" type="button">Go to today</button></div>
+<p class="sub">30 to 40 minutes a day: 10 to 15 minutes of watching, then 20 to 25 minutes of speaking and writing. Tick karte jao, progress saves in this browser.</p>
+<div class="meter"><div class="bar"><i id="fill"></i></div><div class="pct" id="pct">0%</div></div>
+<div class="tiles">
+<div class="tile"><b id="tD">0<small>/60</small></b><span>Days done</span></div>
+<div class="tile"><b id="tV">0</b><span>Videos watched</span></div>
+<div class="tile"><b id="tP">0</b><span>Practice tasks</span></div>
+<div class="tile"><b id="tH">0<small>h</small></b><span>Time put in</span></div>
+</div>
+<div class="ctl" id="ctl"></div>
+</div></header>
+<main>
+<p class="how"><b>Every day:</b> watch the video (if it's longer than 15 minutes, watch the first 15), then do the practice out loud. Record yourself on your phone. Keep one notes file called <b>Phrase bank</b> for new lines you like. A link is gone? Search its title on YouTube.</p>
+<div id="list"></div>
+</main>
+<footer>Videos are free lessons from public YouTube channels, picked for each topic. Your ticks stay only in this browser on this device.</footer>
+<script>
+const PH=[["Foundation & confidence",1,12],["Everyday office English",13,24],["Interviews & your projects",25,38],["Meetings, presentations & writing",39,50],["Revision & mocks",51,60]];
+const D=[
+["Think in English",[["OkbAsTGz6lo","How to Think in English (Stop Translating in Your Head)"]],["Narrate your morning out loud in English for 3 minutes","Record a 60-second intro of yourself (name, college, what you build). Keep it: you'll compare it on Day 60","Phrase bank: write 5 sentences you use every day (I'm working on…, I'll get back to you…)"],"Perfect English nahi chahiye. Aim for 5 minutes with no Hindi in your head."],
+["Shadowing basics",[["ljEP_ywBm7I","Shadowing Technique in English: are you wasting your time?"]],["Pick a 1-minute clip and shadow it 5 times (repeat right after the speaker)","Record your 5th try and listen once","Note 3 sounds or words that felt hard"],"Shadowing means copying the rhythm, not only the words. Speed comes later."],
+["Introduce yourself",[["ESVJTO1BlD4","How to Introduce yourself in a Job Interview"]],["Write a 4-line intro: who you are, studies, one project, what you want next","Say it out loud 5 times without reading","Record the final version in under 60 seconds"],"Your intro is the English you will speak the most. Make it smooth."],
+["Kill the filler words",[["n6p9przfmqw","How to Stop Using Fillers When you Speak in English"]],["Talk 2 minutes on 'my favourite app' and count your um/uh in the recording","Do it again, using a short pause instead of each filler","Phrase bank: 3 thinking phrases (Let me think…, That's a good question…, In short…)"],"A 1-second pause sounds more confident than 'ummm'."],
+["Words Indians often mispronounce",[["i8WvwsfRe-M","90% Indians Pronounce These English Words Wrong"]],["Say each word from the video 3 times, slowly","Look up 5 tech words you use (data, cache, route, Linux, GitHub) and say them aloud","Record one sentence that uses all 5 words"],"Clear beats fast. Open your mouth fully on each vowel."],
+["Stress and intonation",[["kIapQVNq3D4","Introduction to Stress and Intonation - English with Jennifer"]],["Mark the stressed syllable in 10 words: develop, project, database, deployment, analysis, component, interview, company, experience, technology","Read one paragraph of a tech blog aloud, stressing the key words","Record one question (voice goes up) and one statement (voice goes down)"],"English sounds flat when every word gets the same weight."],
+["Weekly review 1",[],["Re-record your Day 3 intro and compare it with Day 1","Shadow the Day 2 clip once more","Write 5 lines: what got easier this week, what is still hard"],"Review days are where the habit sticks. Don't skip them."],
+["Tenses you actually need",[["UPVVNpQda6A","5 common grammar mistakes with tenses in English language and how to avoid them"]],["Write 3 sentences each: I do (routine), I did (yesterday), I have done (I have built…)","Speak 1 minute on 'what I did yesterday', past tense only","Find 2 tense mistakes you make and write the correct version"],"Interviews mostly need three tenses: I do, I did, I have done."],
+["Linking words",[["-JqAs_vdQb8","How To Connect Ideas In English [with Linking Words]"]],["Write 5 sentences using: however, because of this, on top of that, for example, as a result","Describe your college day in 1 minute using at least 4 linking words","Phrase bank: add your 5 favourite linkers"],"Linkers turn short broken lines into one flowing answer."],
+["Organise your thoughts",[["Z_z-QOagXZU","Articulate Your Thoughts Clearly: 3 PRECISE Steps!"]],["Answer 'Why did you choose CSE?' as Point, Reason, Example, Point","Record it in under 60 seconds","Do the same for 'What do you do in your free time?'"],"Point pehle, details baad mein."],
+["Common speaking mistakes",[["Mfq4Q_SfOzU","DON'T MAKE These Common English Speaking MISTAKES"]],["Write down every mistake from the video that you also make","Make one correct sentence for each and say it 3 times","Explain 2 of them to a friend, or record yourself explaining"],"Fix your top 3 repeat mistakes. Ignore the rest for now."],
+["Speak clearly",[["PiNN-HmHu7A","9 Habits for Clearer Speaking (I Wish I Knew Sooner)"]],["Read a short news paragraph aloud at 80% speed and record it","Use 2 habits from the video in a 2-minute talk about your hometown","Listen back and note one thing to improve"],"Slow down by 20%. It instantly sounds more professional."],
+["Small talk at work",[["AkAPnHiHRdE","Feel Confident at Work: Small Talk Phrases You Need to Know"]],["Prepare answers to: How was your weekend? How's your day going? What are you working on?","Have a 2-minute small-talk chat with a friend or Claude (or play both sides)","Phrase bank: 5 openers and 3 polite exits (I'll let you get back to it)"],"Small talk is ping-pong: answer, then ask one back."],
+["Weekly review 2",[],["Redo your Day 10 answer. Is it shorter and clearer now?","Do 3 minutes of small talk with anyone, in English","Read every phrase-bank line from this week aloud"],"Two weeks done. Listen to Day 1 once, just to see the gap."],
+["Asking for clarification",[["TLw5Q3rmnMo","13 Ways to Clarify When You Don't Understand Someone"]],["Learn 5 lines: Could you say that again? Just to confirm, you mean…? What do you mean by…?","Play any 5-minute tech talk, pause twice and ask a clarifying question out loud","Write a chat message asking your manager to clarify a task"],"Asking is smart. Guessing wrong is the real risk."],
+["Daily stand-up update",[["MsxcpZr1LpM","English for Developers: Real Daily Stand-up Meeting | Listening Practice"]],["Write your stand-up: Yesterday I…, Today I'll…, I'm blocked on…","Say it in under 45 seconds, 3 times","Do a stand-up for one of your real projects and record it"],"Stand-ups reward short and clear: three sentences, done."],
+["Phrasal verbs for the office",[["iHpdZ8h945k","15 PHRASAL VERBS for Business and the Office"]],["Write one work sentence for 8 phrasal verbs from the video","Use 3 of them in a 1-minute talk about your week","Phrase bank: add your top 5"],"Office English is full of phrasal verbs: follow up, sort out, go over."],
+["Phone and video calls",[["JoxgruYs9C8","Phone and Video Calls in English: 24 Essential Phrases"]],["Practise openers: Can everyone hear me? Shall we get started?","Practise problem lines: You're breaking up. Could you share your screen?","Role-play a 3-minute call on Google Meet with a friend, or record both sides"],"On calls, speak slower and confirm more."],
+["Saying no politely",[["Qf7B6jI1UoI","7 Ways to Say “NO” Politely in English"]],["Write 3 polite no's: an extra task, a meeting clash, an unclear deadline","Say each aloud with a softener (I'd love to, but…)","Rewrite one blunt Hinglish reply into polite English"],"Polite no = thanks + reason + another option."],
+["Disagreeing politely",[["8vMN7za56KM","How to Disagree Politely at Work in English | 3-Step Method"]],["Practise: I see your point, but… Have we considered…?","Argue both sides of 'React vs Angular' for 1 minute each","Record it. Did you sound calm and not rude?"],"Disagree with the idea, never with the person."],
+["Weekly review 3",[],["Do a full mock stand-up and one small-talk chat","Say your Day 19 and Day 20 lines without notes","Write 5 lines: best new phrase this week and where you'll use it"],"Halfway through office English. Consistency beats intensity."],
+["Professional emails",[["moIucWGgvMc","Write Professional Emails in English | Step-by-Step"]],["Write an email asking HR for an update: subject, greeting, 3 lines, sign-off","Write a short 'sorry for the delay' email","Read both aloud. Do they sound polite and clear?"],"Good email: clear subject, the ask in line one, short paragraphs."],
+["Slack and Teams messages",[["uJIy3iUfpz4","How to write Slack messages: Slack etiquette and Phrases"]],["Write 3 messages: asking for help, sharing a PR, giving a quick update","Rewrite a lone 'Hi' into one complete message with the question","Phrase bank: Quick question… Heads-up… Looping in…"],"Never send just 'Hi'. Put the whole question in one message."],
+["Giving and taking feedback",[["eNtucJ2Ks80","8 Phrases for Giving and Receiving Feedback in English [BEL255]"]],["Practise taking feedback: Thanks, that's helpful. Could you give an example?","Give feedback on a friend's project in 3 lines: what's good, what to improve, a suggestion","Record yourself answering criticism calmly"],"Answer feedback with thanks, not excuses."],
+["Tell me about yourself",[["ts8Ui6EFdws","Tell Me About Yourself Best Answer (for Freshers & No Experience)"]],["Write a 60 to 90 second answer: present, past, future","Practise it 5 times, then record","Time it. It must be under 90 seconds"],"This is question one in almost every interview. Own it."],
+["Explain your project",[["Twn1q82SKpE","How to explain a technical project during an interview"]],["Pick your best project. Write: problem, users, your role, stack, one challenge, result","Explain it in 2 minutes to someone non-technical at home","Record a 2-minute version for an interviewer"],"Start with the problem, not the tech stack."],
+["Project deep dive",[["WWWYYmzp5Ns","#AskRaghav | How To Explain Your Project In Interview"]],["Prepare answers: Why this stack? What was hardest? What would you change?","Explain one technical decision out loud in 1 minute (for example, why JWT or why MongoDB)","Repeat the whole thing for your second project"],"Interviewers dig into 'why'. Keep one reason ready for each choice."],
+["Weekly review 4",[],["Record 'Tell me about yourself' and your project explanation back to back","Compare with your Day 3 recording","List 3 questions you fear and write first answers"],"Fear list today becomes practice list tomorrow."],
+["STAR answers",[["PuZw3PEECIU","How to Ace Interviews Using the STAR Technique | Indeed"]],["Write 2 STAR stories: a team problem and a tough bug or deadline","Tell each in under 2 minutes","Phrase bank: The situation was… My task was… I decided to… As a result…"],"STAR stops rambling. The Result is the part most people forget."],
+["Strengths and weaknesses",[["2rRgOr93jVg","How to Answer Strengths and Weaknesses in Interviews"]],["Pick 2 strengths, each with a short proof story","Pick 1 real weakness and what you're doing to fix it","Record both answers"],"A weakness answer is really a growth answer."],
+["Why should we hire you?",[["hYoBMr_3kG4","How to Answer \"Why should we hire you?\" Interview Question"]],["Write a 3-point answer: skills, projects, attitude","Make one version for a service company and one for a product company","Record both"],"Match the answer to the job description, not to a template."],
+["Five years and why this company",[["_47Xn2TCgAQ","Where Do You See Yourself in 5 Years? (Best Answer for No Experience!)"]],["Write a 45-second answer about learning and growing in tech","Practise 'Why this company?' for one real company you're applying to","Record both"],"Show ambition that fits the company you're talking to."],
+["Salary and HR questions",[["DL9PFe2QIuA","What is Your Salary Expectation Sample Answer for Freshers"]],["Write a polite fresher answer on salary (open to company standards, a range if asked)","Practise answers on relocation, bond and shift timings","Record them and listen for a calm tone"],"Calm and polite wins money talks."],
+["Tell it as a story",[["55nHL8y-UWg","How To Tell Better Stories Than 99% Of People (5 Steps)"]],["Turn one STAR story into a short story with a strong first line","Tell it in 90 seconds","Ask yourself: would a listener remember this tomorrow?"],"People forget lists. They remember stories."],
+["Mock HR interview",[],["Full HR mock: intro, strengths, weakness, why hire you, five years, salary (ask a friend or Claude to interview you)","Record it and note 3 fixes","Redo the weakest answer"],"Mocks feel awkward. Real interviews feel easier after them."],
+["Questions to ask them",[["PzgKkoTPiac","12 Questions to Ask at the End of An Interview | Interview Tips"]],["Pick 3 questions you will ask at the end","Practise the close: Thank you for your time, I really enjoyed…","Record a full closing: questions plus thanks"],"'No questions' sounds like 'no interest'."],
+["Group discussion",[["75gPWNDQWU0","5 Rules to Ace Group Discussions | GD Tips for Interviews & Placements"]],["Topic: 'Remote work vs office work'. Prepare 3 points","Practise one opening line and one summary line","Speak for 2 minutes, record, and check for a clear structure"],"In a GD, quality beats loudness. Open or summarise, and listen."],
+["Thank-you and follow-up email",[["QLzjwdRY71k","How to write the perfect 'Thank You' note after your Interview"]],["Write a thank-you email after an interview (3 to 4 lines)","Write a polite follow-up for when there's no reply after a week","Read both aloud"],"One short, polite follow-up is professional. Five is not."],
+["Speaking up in meetings",[["VIMPeXM8ldw","62 English phrases for WORK MEETINGS | Business English"]],["Pick 10 phrases: adding a point, interrupting politely, agreeing","Use 5 of them in a 2-minute mock meeting","Phrase bank: add them"],"Say something in the first 5 minutes of every meeting."],
+["Running a meeting",[["cumgPO3Frs0","How to Lead a Business Meeting in English"]],["Write an agenda for a 15-minute team sync","Practise opening, moving to the next point, and closing with action items","Write a 3-line meeting summary message"],"A good meeting ends with who does what, by when."],
+["Presentation phrases",[["Fxp362ps20A","How to Give a Presentation in English | 20 Phrases you MUST know!"]],["Make a 3-slide outline for one of your projects","Practise the intro, 'Moving on to…', and the conclusion","Record a 3-minute presentation"],"Signpost: tell people where you are in the talk."],
+["Weekly review 5",[],["Mock meeting: give an update, disagree once, close with next steps","Re-record the Day 41 presentation with fewer fillers","Write 5 lines of reflection"],"Six weeks in. Your Day 1 self would be surprised."],
+["A strong opening",[["fzIxD1jXn44","Presentations in English - How to Give a Presentation - Business English"]],["Write 3 openings for your project talk: a question, a number, a story","Say each aloud and pick the best","Record the first 60 seconds of your talk"],"The first 30 seconds decide whether they listen."],
+["Handling questions",[["PS90YsHjAU4","How to deal with questions during a presentation"]],["List 5 questions someone may ask about your project","Answer each in 2 or 3 sentences","Practise: I'm not sure, let me check and get back to you"],"'I don't know, but I'll find out' is a strong answer."],
+["Advanced presenting",[["KIoyNaPLNOM","MORE Advanced Phrases for Presenting in English"]],["Fit 5 advanced phrases into your talk","Record the full 5-minute project presentation","Watch it once with the sound off: check posture and eye contact"],"How you stand says as much as what you say."],
+["Short and confident",[["g-SoYFXk0A8","How to Communicate Clearly and Confidently Using Concise Sentences"]],["Take a long paragraph you wrote (email or README) and cut it in half","Explain 'What is an API?' in 3 sentences","Explain 'What is React?' in 3 sentences"],"Concise sounds confident."],
+["Writing for a new job",[["O0OW63T_sbU","How to Write Professional Emails & Teams Messages | First 30 Days at Work"]],["Write a first-week hello message to a new team","Write a status email to a manager: done, next, blockers","Write a leave request email"],"Clear writing makes people trust you before they meet you."],
+["Disagreeing in code reviews",[["xjlDqR3Z1Ws","Smart Ways To Disagree in English At Work (B1 - C1 level)"]],["Role-play a code-review disagreement: suggest a change politely","Write a PR comment that suggests instead of orders","Record a calm 1-minute disagreement"],"'What do you think about…?' opens more doors than 'This is wrong'."],
+["Weekly review 6",[],["Present your project in 5 minutes and handle 3 questions","Write one email and one Slack update from memory","Write 5 lines of reflection"],"One more week of new skills, then it's all practice."],
+["Pronunciation check-up",[["TssaA2geuds","WORD STRESS & INTONATION in English"]],["Mark stress in your self-intro script, then read it","Shadow a 1-minute clip from any tech talk 5 times","Record your intro and compare it with Day 3"],"Small fixes in stress make a big difference in how clear you sound."],
+["Mock: intro and projects",[["hg6HzvtZSR4","Tell Me About Yourself (Copy This Answer)"]],["Full mock: 'Tell me about yourself' plus 2 projects, recorded","Note 3 fixes","Redo the weakest answer"],"Don't copy anyone's answer word for word. Borrow the structure."],
+["Mock: behavioural round",[["uQEuo7woEEk","STAR INTERVIEW QUESTIONS & ANSWERS!"]],["Answer 4 STAR questions: conflict, failure, leadership, deadline","Record each in under 2 minutes","Polish the best one"],"Same story can answer many questions. Have 4 good ones ready."],
+["Mock: explain tech out loud",[],["Explain 3 ideas out loud: REST API, JWT login, how React re-renders","Explain one bug you fixed, step by step","Record it and check: clear start, middle, end?"],"Technical rounds are English rounds too."],
+["Mock: a full workday",[["qqfy3GyNfTM","Mastering English for Daily Standups: Discussing Project Updates"]],["Give a stand-up update","Write the matching Slack update and one email","Do 2 minutes of small talk"],"Office English is mostly short updates, done well, every day."],
+["Mock: final presentation",[["Ri4zLmpyz-E","50 English Phrases for Presentations"]],["Give your final 5-minute presentation, recorded","Handle 3 questions","Score yourself 1 to 5 on clarity, pace and fillers"],"Score honestly. That's how the next 60 days get planned."],
+["Weekly review 7",[],["Read your whole phrase bank aloud","Write: what changed since Day 7?","Pick 3 weak areas for the last 4 days"],"Final stretch. Focus on what's still weak."],
+["Mock: group discussion",[["3JYNdQKNl68","How to Prepare for and Crack Group Discussions: Become a GD Hero"]],["Topic: 'Online vs offline learning'. Prepare 3 points","Speak for 3 minutes and record","Write a 3-line summary as if closing the GD"],"Summarising well can win a GD even if you spoke less."],
+["Mock: networking",[["kIRvpMK1t4c","100 SMALL TALK PHRASES You Can Use RIGHT NOW"]],["Introduce yourself as if at a tech meetup, in 30 seconds","Do 3 minutes of small talk with a friend or Claude","Write a 2-line LinkedIn connection note"],"Long video: watch the first 15 minutes only."],
+["Full mock interview",[],["30-minute mock: HR, project and behavioural (with a friend or Claude)","Record it and list the top 3 fixes","Fix the top one today"],"Treat it like the real thing: dress, sit straight, camera on."],
+["Day 60: see the change",[],["Re-record your Day 1 intro and play both","Write your English plan for the next 30 days in 3 lines","Tell someone what improved"],"Day 1 vs Day 60 recording is your proof. Keep going."]
+];
+{
+const K="eng60-progress-v1";let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const TV=D.reduce((a,d)=>a+d[1].length,0),TP=D.reduce((a,d)=>a+d[2].length,0);
+let filt="all",hide=false;
+const keys=n=>{const d=D[n-1];return[...d[1].map((_,i)=>"v"+n+"-"+i),...d[2].map((_,i)=>"p"+n+"-"+i)]};
+const dayDone=n=>keys(n).every(k=>S[k]);
+const ctl=document.getElementById("ctl");
+ctl.innerHTML='<button class="chip" data-f="all" aria-pressed="true" type="button">All</button>'+PH.map((p,i)=>`<button class="chip" data-f="${i}" aria-pressed="false" type="button">${esc(p[0])}</button>`).join("")+'<button class="chip" id="hide" aria-pressed="false" type="button">Hide done</button>';
+const list=document.getElementById("list");
+list.innerHTML=PH.map((p,pi)=>{
+ let h=`<section data-p="${pi}"><div class="ph"><h2>${esc(p[0])}</h2><div class="r"></div><span class="c" id="pc${pi}"></span></div>`;
+ for(let n=p[1];n<=p[2];n++){const d=D[n-1];
+  const vs=d[1].map((v,i)=>`<li><input type="checkbox" data-k="v${n}-${i}" aria-label="Mark video watched"><span class="yt">YT</span><a href="https://www.youtube.com/watch?v=${esc(v[0])}" target="_blank" rel="noopener">${esc(v[1])}</a></li>`).join("");
+  const ps=d[2].map((t,i)=>`<li><input type="checkbox" data-k="p${n}-${i}" aria-label="Mark task done"><span>${esc(t)}</span></li>`).join("");
+  h+=`<details data-n="${n}"><summary><span class="n">${pad(n)}</span><span class="top"><span class="t">${esc(d[0])}</span><span class="m" id="m${n}"></span></span><span class="mini"><i id="b${n}"></i></span><span class="car">▶</span></summary><div class="body">`+
+   (d[1].length?`<div class="st">Watch · 10 to 15 min</div><ul>${vs}</ul>`:`<div class="st">Watch</div><p class="nv">No video today. Practice day.</p>`)+
+   `<div class="st">Practice · 20 to 25 min</div><ul>${ps}</ul><p class="foc"><b>Aaj ka focus</b> ${esc(d[3])}</p></div></details>`}
+ return h+"</section>"}).join("");
+function render(){
+ let dd=0,vv=0,pp=0;
+ for(let n=1;n<=60;n++){const d=D[n-1],ks=keys(n),got=ks.filter(k=>S[k]).length,done=got===ks.length;
+  if(done)dd++;vv+=d[1].filter((_,i)=>S["v"+n+"-"+i]).length;pp+=d[2].filter((_,i)=>S["p"+n+"-"+i]).length;
+  const el=list.querySelector(`details[data-n="${n}"]`);el.dataset.done=done?"1":"0";
+  document.getElementById("m"+n).textContent=(d[1].length?d[1].length+" video · ":"practice day · ")+d[2].length+" tasks · "+got+"/"+ks.length;
+  document.getElementById("b"+n).style.width=Math.round(got/ks.length*100)+"%";
+  el.classList.toggle("hid",hide&&done)}
+ PH.forEach((p,i)=>{let c=0;for(let n=p[1];n<=p[2];n++)if(dayDone(n))c++;document.getElementById("pc"+i).textContent=`Day ${p[1]}–${p[2]} · ${c}/${p[2]-p[1]+1} done`});
+ list.querySelectorAll("input[data-k]").forEach(b=>{b.checked=!!S[b.dataset.k];b.closest("li").classList.toggle("d",b.checked)});
+ const all=TV+TP,pct=Math.round((vv+pp)/all*100);
+ document.getElementById("fill").style.width=pct+"%";document.getElementById("pct").textContent=pct+"%";
+ document.getElementById("tD").innerHTML=dd+"<small>/60</small>";
+ document.getElementById("tV").innerHTML=vv+"<small>/"+TV+"</small>";
+ document.getElementById("tP").innerHTML=pp+"<small>/"+TP+"</small>";
+ document.getElementById("tH").innerHTML=(Math.round(dd*35/6)/10)+"<small>h</small>"}
+list.addEventListener("change",e=>{const k=e.target.dataset.k;if(!k)return;if(e.target.checked)S[k]=1;else delete S[k];save();render()});
+ctl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.id==="hide"){hide=!hide;b.setAttribute("aria-pressed",hide);render();return}
+ filt=b.dataset.f;ctl.querySelectorAll("[data-f]").forEach(c=>c.setAttribute("aria-pressed",c===b));
+ list.querySelectorAll("section").forEach(s=>s.classList.toggle("hid",filt!=="all"&&s.dataset.p!==filt))});
+function today(){let n=1;while(n<60&&dayDone(n))n++;return n}
+document.getElementById("go").addEventListener("click",()=>{const n=today(),p=PH.findIndex(x=>n>=x[1]&&n<=x[2]);
+ if(filt!=="all"&&+filt!==p)ctl.querySelector('[data-f="all"]').click();
+ const el=list.querySelector(`details[data-n="${n}"]`);el.classList.remove("hid");el.open=true;
+ const hd=document.querySelector("header"),off=getComputedStyle(hd).position==="sticky"?hd.offsetHeight+8:8;scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+render();list.querySelector(`details[data-n="${today()}"]`).open=true;
+}
+</script>
+</body>
+</html>
